@@ -1,0 +1,70 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+
+html {
+  font-family: Helvetica, sans-serif;
+  line-height: 1.5;
+  font-size: 1rem;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 1rem;
+  background-color: #eee;
+}
+
+h3 {
+  font-size: 1.8rem;
+  font-weight: normal;
+  text-transform: uppercase;
+
+}
+
+#grid-container {
+  width: 450px;
+  height: 450px;
+  display: flex;
+  flex-wrap: wrap;
+  .block {
+    background-color: skyblue;
+    border-radius: 0.5rem;
+    color: #fff;
+    margin: 0.5rem;
+    flex: 1 1 100px;
+    min-height: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+}
+
+.controller {
+  width: 450px;
+  padding:  .5rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.add-btn, .remove-btn {
+  width: 120px;
+  height: 30px;
+  font-weight: bold;
+  font-size: 1rem;  
+  cursor: pointer;
+  background-color: blueviolet;
+  border-radius: 0.8rem;
+  border: none;
+  color: #fff;
+}
+
